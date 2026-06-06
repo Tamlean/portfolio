@@ -1,0 +1,370 @@
+﻿<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Exercise 2 | Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="css/custom.css" />
+  </head>
+  <body class="bg-slate-50 text-slate-700 antialiased">
+    <header
+      class="sticky top-0 z-50 bg-white/90 backdrop-blur border-b border-sky-100"
+    >
+      <div class="max-w-5xl mx-auto px-4 sm:px-6">
+        <div class="flex items-center justify-between h-16">
+          <a href="index.html" class="text-lg font-semibold text-sky-700"
+            >Portfolio</a
+          >
+          <nav class="hidden md:flex items-center gap-8 text-sm text-slate-600">
+            <a href="index.html" class="nav-link">About</a>
+            <a href="du-an.html" class="nav-link">Projects</a>
+            <a href="tong-ket.html" class="nav-link">About Me</a>
+          </nav>
+          <button
+            id="menu-btn"
+            class="md:hidden p-2 text-sky-600"
+            aria-label="Open menu"
+          >
+            <svg
+              class="w-6 h-6"
+              fill="none"
+              stroke="currentColor"
+              viewBox="0 0 24 24"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M4 6h16M4 12h16M4 18h16"
+              />
+            </svg>
+          </button>
+        </div>
+        <nav
+          id="mobile-menu"
+          class="hidden md:hidden pb-4 flex flex-col gap-3 text-sm"
+        >
+          <a href="index.html">About</a>
+          <a href="du-an.html">Projects</a>
+          <a href="tong-ket.html">About Me</a>
+        </nav>
+      </div>
+    </header>
+
+    <article class="max-w-5xl mx-auto px-4 sm:px-6 py-12 sm:py-16">
+      <a
+        href="du-an.html"
+        class="text-sm text-sky-600 hover:text-sky-700 mb-6 inline-block"
+        >← Back to Projects</a
+      >
+
+      <span
+        class="text-xs font-medium text-sky-600 bg-sky-50 px-2.5 py-1 rounded"
+        >Exercise 2</span
+      >
+      <h1 class="text-3xl font-bold text-slate-800 mt-4 mb-2">
+        Khai thác dữ liệu và thông tin
+      </h1>
+      <p class="text-slate-500 mb-8">Tìm kiếm & đánh giá thông tin học thuật</p>
+
+      <div class="project-media aspect-video mb-8">
+        <img src="images/bai-2-cover.png" alt="Exercise 2 cover" />
+      </div>
+
+      <div class="bg-sky-50 border border-sky-100 rounded-xl p-6 mb-8">
+        <h2 class="font-semibold text-sky-700 mb-2">Objective</h2>
+        <p class="text-slate-600 leading-relaxed">
+          Chọn chủ đề liên quan ngành học, tìm kiếm từ nhiều nguồn học thuật,
+          thu thập ≥10 tài liệu (≥5 bài báo khoa học) và đánh giá độ tin cậy.
+        </p>
+      </div>
+
+      <section class="mb-10">
+        <h2 class="text-xl font-bold text-slate-800 mb-3">Research Topic</h2>
+        <p
+          class="text-slate-600 leading-relaxed bg-white border border-sky-100 rounded-lg p-5"
+        >
+          <strong>Chẩn đoán Miễn dịch – Huyết thanh học:</strong> Xét nghiệm
+          IGRA trong chẩn đoán Lao
+        </p>
+      </section>
+
+      <section class="mb-10">
+        <h2 class="text-xl font-bold text-slate-800 mb-4">Search Process</h2>
+        <p class="text-slate-600 mb-4">Em đã tìm kiếm từ 4 nhóm nguồn:</p>
+        <div class="grid sm:grid-cols-2 gap-4">
+          <div class="bg-white border border-sky-100 rounded-lg p-4">
+            <h3 class="font-medium text-sky-700 mb-2">
+              Cơ sở dữ liệu học thuật
+            </h3>
+            <ul class="text-sm text-slate-600 space-y-1">
+              <li>• Google Scholar, PubMed</li>
+              <li>• ScienceDirect (IJID)</li>
+              <li>• Nature Biomedical Engineering</li>
+            </ul>
+          </div>
+          <div class="bg-white border border-sky-100 rounded-lg p-4">
+            <h3 class="font-medium text-sky-700 mb-2">
+              Tạp chí & Sách chuyên khảo
+            </h3>
+            <ul class="text-sm text-slate-600 space-y-1">
+              <li>• Communications Biology (Nature)</li>
+              <li>• Giáo trình Miễn dịch học ĐHY Hà Nội</li>
+            </ul>
+          </div>
+          <div class="bg-white border border-sky-100 rounded-lg p-4">
+            <h3 class="font-medium text-sky-700 mb-2">Tổ chức y tế</h3>
+            <ul class="text-sm text-slate-600 space-y-1">
+              <li>• WHO — Policy Statement</li>
+              <li>• CDC Hoa Kỳ — Clinical Guidance</li>
+            </ul>
+          </div>
+          <div class="bg-white border border-sky-100 rounded-lg p-4">
+            <h3 class="font-medium text-sky-700 mb-2">Nguồn mở Internet</h3>
+            <ul class="text-sm text-slate-600 space-y-1">
+              <li>• MEDLATEC, Diag.vn</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="mb-10">
+        <h2 class="text-xl font-bold text-slate-800 mb-4">
+          Credibility Ranking
+        </h2>
+        <div class="overflow-x-auto rounded-xl border border-sky-100">
+          <table class="prose-table">
+            <thead>
+              <tr>
+                <th>Nguồn</th>
+                <th>Loại hình</th>
+                <th>Đánh giá tóm tắt</th>
+                <th>Xếp hạng</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Nature Biomedical Engineering</td>
+                <td>Tạp chí khoa học đầu ngành</td>
+                <td>Thử nghiệm lâm sàng chip ASTRA, cập nhật 06/2025</td>
+                <td>
+                  <span
+                    class="badge-rank-high text-xs px-2 py-0.5 rounded font-medium"
+                    >Rất Cao</span
+                  >
+                </td>
+              </tr>
+              <tr>
+                <td>WHO</td>
+                <td>Tổ chức quốc tế</td>
+                <td>Tổng quan hệ thống GRADE, văn bản chính sách 2011</td>
+                <td>
+                  <span
+                    class="badge-rank-high text-xs px-2 py-0.5 rounded font-medium"
+                    >Rất Cao</span
+                  >
+                </td>
+              </tr>
+              <tr>
+                <td>CDC Hoa Kỳ</td>
+                <td>Cơ quan Chính phủ</td>
+                <td>Hướng dẫn lâm sàng FDA, cập nhật 05/2024</td>
+                <td>
+                  <span
+                    class="badge-rank-high text-xs px-2 py-0.5 rounded font-medium"
+                    >Rất Cao</span
+                  >
+                </td>
+              </tr>
+              <tr>
+                <td>Communications Biology</td>
+                <td>Tạp chí khoa học uy tín</td>
+                <td>Phân tích chất chuyển hóa trên 199 đối tượng, 05/2026</td>
+                <td>
+                  <span
+                    class="badge-rank-mid text-xs px-2 py-0.5 rounded font-medium"
+                    >Cao</span
+                  >
+                </td>
+              </tr>
+              <tr>
+                <td>ScienceDirect / IJID</td>
+                <td>Tạp chí chuyên ngành</td>
+                <td>Tổng quan tài liệu truyền nhiễm, 2022 & 2026</td>
+                <td>
+                  <span
+                    class="badge-rank-mid text-xs px-2 py-0.5 rounded font-medium"
+                    >Cao</span
+                  >
+                </td>
+              </tr>
+              <tr>
+                <td>Đại học Y Hà Nội</td>
+                <td>Giáo trình đào tạo</td>
+                <td>Kiến thức miễn dịch học nền tảng, 2022</td>
+                <td>
+                  <span
+                    class="badge-rank-mid text-xs px-2 py-0.5 rounded font-medium"
+                    >Cao</span
+                  >
+                </td>
+              </tr>
+              <tr>
+                <td>MEDLATEC / Diag</td>
+                <td>Cổng thông tin y tế</td>
+                <td>Bài viết phổ biến kiến thức thực hành tại VN</td>
+                <td>
+                  <span
+                    class="text-xs px-2 py-0.5 rounded font-medium bg-slate-100 text-slate-600"
+                    >Trung bình</span
+                  >
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="mb-10">
+        <h2 class="text-xl font-bold text-slate-800 mb-4">
+          Evaluation Criteria
+        </h2>
+        <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-3">
+          <div
+            class="bg-white border border-sky-100 rounded-lg p-4 text-center text-sm"
+          >
+            <div class="text-sky-600 font-semibold mb-1">Tác giả</div>
+            <div class="text-slate-500">Uy tín, chuyên môn</div>
+          </div>
+          <div
+            class="bg-white border border-sky-100 rounded-lg p-4 text-center text-sm"
+          >
+            <div class="text-sky-600 font-semibold mb-1">Cơ quan xuất bản</div>
+            <div class="text-slate-500">Tạp chí, tổ chức</div>
+          </div>
+          <div
+            class="bg-white border border-sky-100 rounded-lg p-4 text-center text-sm"
+          >
+            <div class="text-sky-600 font-semibold mb-1">Phương pháp</div>
+            <div class="text-slate-500">RCT, review, hướng dẫn</div>
+          </div>
+          <div
+            class="bg-white border border-sky-100 rounded-lg p-4 text-center text-sm"
+          >
+            <div class="text-sky-600 font-semibold mb-1">Trích dẫn</div>
+            <div class="text-slate-500">Mức độ ảnh hưởng</div>
+          </div>
+          <div
+            class="bg-white border border-sky-100 rounded-lg p-4 text-center text-sm"
+          >
+            <div class="text-sky-600 font-semibold mb-1">Tính cập nhật</div>
+            <div class="text-slate-500">Năm xuất bản</div>
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <h2 class="text-xl font-bold text-slate-800 mb-4">References</h2>
+        <details class="bg-white border border-sky-100 rounded-lg">
+          <summary
+            class="p-4 font-medium text-sky-700 flex items-center justify-between"
+          >
+            Danh mục 10+ tài liệu
+            <svg
+              class="chevron w-5 h-5 text-sky-400"
+              fill="none"
+              stroke="currentColor"
+              viewBox="0 0 24 24"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M19 9l-7 7-7-7"
+              />
+            </svg>
+          </summary>
+          <div
+            class="px-4 pb-4 text-sm text-slate-600 space-y-3 border-t border-sky-50 pt-4"
+          >
+            <p><strong>Tổ chức y tế:</strong></p>
+            <ul class="list-disc list-inside space-y-1 ml-2">
+              <li>
+                CDC (2024). Clinical Testing Guidance for Tuberculosis: IGRA.
+                <a
+                  href="https://www.cdc.gov/tb/hcp/testing-diagnosis/igra.html"
+                  class="text-sky-600 hover:underline"
+                  target="_blank"
+                  >cdc.gov</a
+                >
+              </li>
+              <li>
+                WHO (2011). Commercial Serodiagnostic Tests for Diagnosis of
+                Tuberculosis.
+                <a
+                  href="https://iris.who.int/"
+                  class="text-sky-600 hover:underline"
+                  target="_blank"
+                  >iris.who.int</a
+                >
+              </li>
+            </ul>
+            <p><strong>Bài báo khoa học:</strong></p>
+            <ul class="list-disc list-inside space-y-1 ml-2">
+              <li>
+                IJID (2022). The role of IGRA in tuberculosis infection.
+                doi:10.1016/j.ijid.2022.02.047
+              </li>
+              <li>
+                IJID (2026). Toward tuberculosis elimination strategy.
+                doi:10.1016/j.ijid.2026.108518
+              </li>
+              <li>
+                Ning et al. (2026). Self-powered rapid antigen-specific T-cell
+                assay. Nature Biomed. Eng. doi:10.1038/s41551-025-01441-5
+              </li>
+              <li>
+                Setiabudiawan et al. (2026). Circulating metabolites and M.
+                tuberculosis. Communications Biology.
+              </li>
+            </ul>
+            <p><strong>Giáo trình & Website:</strong></p>
+            <ul class="list-disc list-inside space-y-1 ml-2">
+              <li>ĐHY Hà Nội (2022). Miễn dịch học.</li>
+              <li>
+                Diag (2024). IGRA Test.
+                <a
+                  href="https://diag.vn/en/blog/medical-knowledge/igra-test-detect-tuberculosis/"
+                  class="text-sky-600 hover:underline"
+                  target="_blank"
+                  >diag.vn</a
+                >
+              </li>
+              <li>
+                MEDLATEC (2020). Xét nghiệm IGRAs.
+                <a
+                  href="https://medlatec.vn/"
+                  class="text-sky-600 hover:underline"
+                  target="_blank"
+                  >medlatec.vn</a
+                >
+              </li>
+            </ul>
+          </div>
+        </details>
+      </section>
+
+    </article>
+
+    <!-- EDIT: Footer — your name -->
+    <footer class="bg-slate-800 text-slate-400 py-10">
+      <div class="max-w-5xl mx-auto px-4 text-center text-sm">
+        <p class="text-slate-300 font-medium">
+          Nông Thị Tâm — Portfolio
+        </p>
+      </div>
+    </footer>
+    <script src="js/main.js"></script>
+  </body>
+</html>

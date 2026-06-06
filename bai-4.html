@@ -1,0 +1,159 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Exercise 4 | Portfolio</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="css/custom.css">
+</head>
+<body class="bg-slate-50 text-slate-700 antialiased">
+
+  <header class="sticky top-0 z-50 bg-white/90 backdrop-blur border-b border-sky-100">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6">
+      <div class="flex items-center justify-between h-16">
+        <a href="index.html" class="text-lg font-semibold text-sky-700">Portfolio</a>
+        <nav class="hidden md:flex items-center gap-8 text-sm text-slate-600">
+          <a href="index.html" class="nav-link">About</a>
+          <a href="du-an.html" class="nav-link">Projects</a>
+          <a href="tong-ket.html" class="nav-link">About Me</a>
+        </nav>
+        <button id="menu-btn" class="md:hidden p-2 text-sky-600" aria-label="Open menu">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+        </button>
+      </div>
+      <nav id="mobile-menu" class="hidden md:hidden pb-4 flex flex-col gap-3 text-sm">
+        <a href="index.html">About</a>
+        <a href="du-an.html">Projects</a>
+        <a href="tong-ket.html">About Me</a>
+      </nav>
+    </div>
+  </header>
+
+  <article class="max-w-5xl mx-auto px-4 sm:px-6 py-12 sm:py-16">
+    <a href="du-an.html" class="text-sm text-sky-600 hover:text-sky-700 mb-6 inline-block">← Back to Projects</a>
+
+    <span class="text-xs font-medium text-sky-600 bg-sky-50 px-2.5 py-1 rounded">Exercise 4</span>
+    <h1 class="text-3xl font-bold text-slate-800 mt-4 mb-2">Hợp tác trực tuyến</h1>
+    <p class="text-slate-500 mb-8">Giao tiếp và hợp tác trong môi trường số</p>
+
+    <div class="project-media aspect-video mb-8">
+      <img src="images/bai-4-cover.png" alt="Exercise 4 cover">
+    </div>
+
+    <div class="bg-sky-50 border border-sky-100 rounded-xl p-6 mb-8">
+      <h2 class="font-semibold text-sky-700 mb-2">Objective</h2>
+      <p class="text-slate-600 leading-relaxed">Sử dụng công cụ hợp tác trực tuyến cho dự án nhóm: quản lý nhiệm vụ, soạn thảo tài liệu, lưu trữ tệp và giao tiếp hiệu quả.</p>
+    </div>
+
+    <section class="mb-10">
+      <h2 class="text-xl font-bold text-slate-800 mb-4">Tools Selected</h2>
+      <div class="grid sm:grid-cols-2 gap-4">
+        <div class="bg-white border border-sky-100 rounded-xl p-5 flex gap-4 items-start">
+          <div class="w-10 h-10 bg-sky-100 rounded-lg flex items-center justify-center text-sky-600 font-bold text-sm shrink-0">T</div>
+          <div>
+            <h3 class="font-semibold text-slate-800">Trello</h3>
+            <p class="text-sm text-slate-500 mt-1">Project management & task assignment</p>
+          </div>
+        </div>
+        <div class="bg-white border border-sky-100 rounded-xl p-5 flex gap-4 items-start">
+          <div class="w-10 h-10 bg-sky-100 rounded-lg flex items-center justify-center text-sky-600 font-bold text-sm shrink-0">G</div>
+          <div>
+            <h3 class="font-semibold text-slate-800">Google Docs</h3>
+            <p class="text-sm text-slate-500 mt-1">Collaborative document editing</p>
+          </div>
+        </div>
+        <div class="bg-white border border-sky-100 rounded-xl p-5 flex gap-4 items-start">
+          <div class="w-10 h-10 bg-sky-100 rounded-lg flex items-center justify-center text-sky-600 font-bold text-sm shrink-0">D</div>
+          <div>
+            <h3 class="font-semibold text-slate-800">Google Drive</h3>
+            <p class="text-sm text-slate-500 mt-1">File storage & sharing</p>
+          </div>
+        </div>
+        <div class="bg-white border border-sky-100 rounded-xl p-5 flex gap-4 items-start">
+          <div class="w-10 h-10 bg-sky-100 rounded-lg flex items-center justify-center text-sky-600 font-bold text-sm shrink-0">Z</div>
+          <div>
+            <h3 class="font-semibold text-slate-800">Zalo</h3>
+            <p class="text-sm text-slate-500 mt-1">Team communication</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="mb-10">
+      <h2 class="text-xl font-bold text-slate-800 mb-4">Implementation Process</h2>
+
+      <div class="space-y-6">
+        <div class="bg-white border border-sky-100 rounded-xl p-6">
+          <h3 class="font-semibold text-sky-700 mb-3">1. Quản lý nhiệm vụ — Trello</h3>
+          <p class="text-slate-600 text-sm leading-relaxed mb-4">
+            Em (người dùng Tâm Tâm) đã tạo không gian làm việc cho nhóm, đặt thẻ công việc theo từng cột, chỉ định người phụ trách, đặt deadline và gắn link Google Docs khi nội dung quá dài.
+          </p>
+          <div class="project-gallery cols-2 mb-4">
+            <div class="project-media aspect-doc"><img src="images/bai-4/01.png" alt="Trello board overview" loading="lazy"></div>
+            <div class="project-media aspect-doc"><img src="images/bai-4/02.png" alt="Trello board with task columns" loading="lazy"></div>
+            <div class="project-media aspect-doc"><img src="images/bai-4/04.png" alt="Trello card — Part III personal work" loading="lazy"></div>
+          </div>
+          <p class="text-xs text-slate-400 italic">* Phần III cá nhân được lưu trên mô tả Trello do lịch sử Google Docs hiển thị người ẩn danh.</p>
+        </div>
+
+        <div class="bg-white border border-sky-100 rounded-xl p-6">
+          <h3 class="font-semibold text-sky-700 mb-3">2. Soạn thảo cộng tác — Google Docs</h3>
+          <p class="text-slate-600 text-sm leading-relaxed mb-4">
+            Cả nhóm chỉnh sửa, đóng góp nội dung trực tiếp trên tài liệu chung. Lịch sử chỉnh sửa giúp theo dõi đóng góp của từng thành viên.
+          </p>
+          <div class="project-media aspect-doc rounded-lg">
+            <img src="images/bai-4/03.png" alt="Google Docs version history" loading="lazy">
+          </div>
+        </div>
+
+        <div class="bg-white border border-sky-100 rounded-xl p-6">
+          <h3 class="font-semibold text-sky-700 mb-3">3. Giao tiếp — Zalo</h3>
+          <ul class="text-slate-600 text-sm space-y-2 leading-relaxed mb-4">
+            <li><strong>Bất đồng bộ:</strong> Thống nhất các vấn đề đơn giản, phản hồi trong vòng 24h.</li>
+            <li><strong>Đồng bộ:</strong> Họp trực tuyến quyết định nội dung quan trọng, trình chiếu hình ảnh thảo luận phân công.</li>
+            <li>Các thành viên sẵn sàng trả lời tin nhắn, không để gián đoạn công việc nhóm.</li>
+          </ul>
+          <div class="project-gallery cols-2">
+            <div class="project-media aspect-doc"><img src="images/bai-4/05.png" alt="Zalo group brainstorming" loading="lazy"></div>
+            <div class="project-media aspect-doc"><img src="images/bai-4/06.png" alt="Zalo — Trello setup" loading="lazy"></div>
+            <div class="project-media aspect-doc"><img src="images/bai-4/07.png" alt="Zalo group chat" loading="lazy"></div>
+            <div class="project-media aspect-doc"><img src="images/bai-4/08.png" alt="Zalo coordination" loading="lazy"></div>
+            <div class="project-media aspect-doc"><img src="images/bai-4/09.png" alt="Zalo meeting links" loading="lazy"></div>
+            <div class="project-media aspect-doc"><img src="images/bai-4/10.png" alt="Zalo — Google Meet session" loading="lazy"></div>
+          </div>
+        </div>
+
+        <div class="bg-white border border-sky-100 rounded-xl p-6">
+          <h3 class="font-semibold text-sky-700 mb-3">4. Lưu trữ — Google Drive</h3>
+          <p class="text-slate-600 text-sm leading-relaxed mb-4">
+            Lưu trữ nội dung theo từng phần của video, sắp xếp theo thứ tự và đặt tên thư mục rõ ràng. Quy ước đặt tên: ngày tháng + tên tệp + loại tệp để dễ kiểm soát khi số lượng tăng.
+          </p>
+          <div class="project-gallery cols-2">
+            <div class="project-media aspect-doc"><img src="images/bai-4/11.png" alt="Google Drive folder structure" loading="lazy"></div>
+            <div class="project-media aspect-doc"><img src="images/bai-4/12.png" alt="Google Drive — shared folders" loading="lazy"></div>
+            <div class="project-media aspect-doc"><img src="images/bai-4/13.png" alt="Google Drive — Part IV files" loading="lazy"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2 class="text-xl font-bold text-slate-800 mb-4">Key Takeaways</h2>
+      <div class="bg-sky-50 border border-sky-100 rounded-xl p-6 text-slate-600 text-sm leading-relaxed space-y-2">
+        <p>• Kết hợp công cụ phù hợp từng mục đích: Trello (quản lý), Docs (nội dung), Drive (lưu trữ), Zalo (giao tiếp).</p>
+        <p>• Giao tiếp bất đồng bộ cho việc nhỏ; đồng bộ cho quyết định quan trọng.</p>
+        <p>• Quy ước đặt tên tệp/thư mục ngay từ đầu giúp tránh khó khăn khi dự án mở rộng.</p>
+      </div>
+    </section>
+  </article>
+
+  <!-- EDIT: Footer — your name -->
+  <footer class="bg-slate-800 text-slate-400 py-10">
+    <div class="max-w-5xl mx-auto px-4 text-center text-sm">
+      <p class="text-slate-300 font-medium">Nông Thị Tâm — Portfolio</p>
+    </div>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+</html>

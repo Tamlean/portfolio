@@ -1,0 +1,318 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Exercise 3 | Portfolio</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="css/custom.css">
+</head>
+<body class="bg-slate-50 text-slate-700 antialiased">
+
+  <header class="sticky top-0 z-50 bg-white/90 backdrop-blur border-b border-sky-100">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6">
+      <div class="flex items-center justify-between h-16">
+        <a href="index.html" class="text-lg font-semibold text-sky-700">Portfolio</a>
+        <nav class="hidden md:flex items-center gap-8 text-sm text-slate-600">
+          <a href="index.html" class="nav-link">About</a>
+          <a href="du-an.html" class="nav-link">Projects</a>
+          <a href="tong-ket.html" class="nav-link">About Me</a>
+        </nav>
+        <button id="menu-btn" class="md:hidden p-2 text-sky-600" aria-label="Open menu">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+        </button>
+      </div>
+      <nav id="mobile-menu" class="hidden md:hidden pb-4 flex flex-col gap-3 text-sm">
+        <a href="index.html">About</a>
+        <a href="du-an.html">Projects</a>
+        <a href="tong-ket.html">About Me</a>
+      </nav>
+    </div>
+  </header>
+
+  <article class="max-w-5xl mx-auto px-4 sm:px-6 py-12 sm:py-16">
+    <a href="du-an.html" class="text-sm text-sky-600 hover:text-sky-700 mb-6 inline-block">← Back to Projects</a>
+
+    <span class="text-xs font-medium text-sky-600 bg-sky-50 px-2.5 py-1 rounded">Exercise 3</span>
+    <h1 class="text-3xl font-bold text-slate-800 mt-4 mb-2">Viết Prompt hiệu quả</h1>
+    <p class="text-slate-500 mb-8">Tổng quan về trí tuệ nhân tạo — Prompt Engineering</p>
+
+    <div class="project-media aspect-video mb-8">
+      <img src="images/bai-3-cover.png" alt="Exercise 3 cover">
+    </div>
+
+    <div class="bg-sky-50 border border-sky-100 rounded-xl p-6 mb-8">
+      <h2 class="font-semibold text-sky-700 mb-2">Objective</h2>
+      <p class="text-slate-600 leading-relaxed">So sánh prompt cơ bản, cải tiến và nâng cao (Few-shot, Chain-of-Thought) qua 3 tác vụ học tập; phân tích lý do hiệu quả và tổng hợp nguyên tắc viết prompt.</p>
+    </div>
+
+    <!-- Tác vụ 1 -->
+    <section class="mb-12">
+      <h2 class="text-xl font-bold text-slate-800 mb-1">Tác vụ 1: Tóm tắt tài liệu học thuật</h2>
+      <p class="text-slate-500 text-sm mb-6">Comparing 4 prompt levels</p>
+
+      <div class="space-y-3">
+        <details class="bg-white border border-sky-100 rounded-lg">
+          <summary class="p-4 flex items-center justify-between">
+            <span><span class="text-xs bg-red-50 text-red-600 px-2 py-0.5 rounded mr-2">Cơ bản</span> Prompt đơn giản</span>
+            <svg class="chevron w-5 h-5 text-sky-400 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+          </summary>
+          <div class="px-4 pb-4 text-sm text-slate-600 border-t border-sky-50 pt-3">
+            <p class="italic bg-slate-50 p-3 rounded">"Tóm tắt cho tôi bài giảng trên (file đính kèm)"</p>
+            <p class="mt-2 text-slate-500">→ AI không hiểu bối cảnh, định dạng đầu ra, đối tượng đọc.</p>
+          </div>
+        </details>
+
+        <details class="bg-white border border-sky-100 rounded-lg">
+          <summary class="p-4 flex items-center justify-between">
+            <span><span class="text-xs bg-amber-50 text-amber-700 px-2 py-0.5 rounded mr-2">Cải tiến</span> Áp dụng CLEAR</span>
+            <svg class="chevron w-5 h-5 text-sky-400 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+          </summary>
+          <div class="px-4 pb-4 text-sm text-slate-600 border-t border-sky-50 pt-3 space-y-2">
+            <p>Đóng vai chuyên gia tóm tắt; bối cảnh sinh viên Y năm 3; giới hạn 500–700 chữ; định dạng: Đề mục, Mục tiêu, Luận điểm, Phương pháp, Hạn chế, Ý nghĩa, Câu hỏi mở.</p>
+          </div>
+        </details>
+
+        <details class="bg-white border border-sky-100 rounded-lg">
+          <summary class="p-4 flex items-center justify-between">
+            <span><span class="text-xs bg-green-50 text-green-700 px-2 py-0.5 rounded mr-2">Nâng cao</span> Few-shot Prompt</span>
+            <svg class="chevron w-5 h-5 text-sky-400 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+          </summary>
+          <div class="px-4 pb-4 text-sm text-slate-600 border-t border-sky-50 pt-3">
+            <p>Cung cấp 2 ví dụ mẫu từ 2 lĩnh vực khác nhau (Tự miễn học & Lean Startup MVP) để AI học theo định dạng mà không sao chép nội dung.</p>
+          </div>
+        </details>
+
+        <details class="bg-white border border-sky-100 rounded-lg">
+          <summary class="p-4 flex items-center justify-between">
+            <span><span class="text-xs bg-green-50 text-green-700 px-2 py-0.5 rounded mr-2">Nâng cao</span> Chain-of-Thought</span>
+            <svg class="chevron w-5 h-5 text-sky-400 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+          </summary>
+          <div class="px-4 pb-4 text-sm text-slate-600 border-t border-sky-50 pt-3">
+            <p>Yêu cầu AI suy nghĩ qua 5 bước: xác định lĩnh vực, luận điểm chính, cấu trúc logic, 5 luận điểm quan trọng, nhược điểm — trước khi đưa bản tóm tắt cuối.</p>
+          </div>
+        </details>
+      </div>
+    <div class="mt-6 space-y-2">
+      <p class="text-slate-500 text-sm mb-3">Kết quả ChatGPT khi thử từng mức prompt:</p>
+      <details class="prompt-screenshots">
+        <summary><span><span class="text-xs bg-red-50 text-red-600 px-2 py-0.5 rounded mr-2">Basic</span>Screenshots (2)</span><svg class="chevron w-5 h-5 text-sky-400 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg></summary>
+        <div class="prompt-screenshots-body">
+          <div class="project-gallery cols-2 mt-3">
+          <div class="project-media aspect-doc"><img src="images/bai-3/01.png" alt="Basic prompt 1" loading="lazy"></div>
+          <div class="project-media aspect-doc"><img src="images/bai-3/02.png" alt="Basic prompt 2" loading="lazy"></div>
+          </div>
+        </div>
+      </details>
+      <details class="prompt-screenshots">
+        <summary><span><span class="text-xs bg-amber-50 text-amber-700 px-2 py-0.5 rounded mr-2">Improved</span>Screenshots (3)</span><svg class="chevron w-5 h-5 text-sky-400 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg></summary>
+        <div class="prompt-screenshots-body">
+          <div class="project-gallery cols-2 mt-3">
+          <div class="project-media aspect-doc"><img src="images/bai-3/03.png" alt="Improved prompt 1" loading="lazy"></div>
+          <div class="project-media aspect-doc"><img src="images/bai-3/04.png" alt="Improved prompt 2" loading="lazy"></div>
+          <div class="project-media aspect-doc"><img src="images/bai-3/05.png" alt="Improved prompt 3" loading="lazy"></div>
+          </div>
+        </div>
+      </details>
+      <details class="prompt-screenshots">
+        <summary><span><span class="text-xs bg-green-50 text-green-700 px-2 py-0.5 rounded mr-2">Advanced</span>Screenshots (8)</span><svg class="chevron w-5 h-5 text-sky-400 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg></summary>
+        <div class="prompt-screenshots-body">
+          <div class="project-gallery cols-2 mt-3">
+          <div class="project-media aspect-doc"><img src="images/bai-3/06.png" alt="Few-shot / CoT 1" loading="lazy"></div>
+          <div class="project-media aspect-doc"><img src="images/bai-3/07.png" alt="Few-shot / CoT 2" loading="lazy"></div>
+          <div class="project-media aspect-doc"><img src="images/bai-3/08.png" alt="Few-shot / CoT 3" loading="lazy"></div>
+          <div class="project-media aspect-doc"><img src="images/bai-3/09.png" alt="Few-shot / CoT 4" loading="lazy"></div>
+          <div class="project-media aspect-doc"><img src="images/bai-3/10.png" alt="Few-shot / CoT 5" loading="lazy"></div>
+          <div class="project-media aspect-doc"><img src="images/bai-3/11.png" alt="Few-shot / CoT 6" loading="lazy"></div>
+          <div class="project-media aspect-doc"><img src="images/bai-3/12.png" alt="Few-shot / CoT 7" loading="lazy"></div>
+          <div class="project-media aspect-doc"><img src="images/bai-3/13.png" alt="Few-shot / CoT 8" loading="lazy"></div>
+          </div>
+        </div>
+      </details>
+    </div>
+    </section>
+
+    <!-- Tác vụ 2 -->
+    <section class="mb-12">
+      <h2 class="text-xl font-bold text-slate-800 mb-1">Tác vụ 2: Giải thích khái niệm phức tạp</h2>
+      <p class="text-slate-500 text-sm mb-6">Chủ đề: Chu kỳ bán rã</p>
+
+      <div class="grid sm:grid-cols-3 gap-4 mb-4">
+        <div class="bg-red-50 border border-red-100 rounded-lg p-4 text-sm">
+          <div class="font-medium text-red-700 mb-2">Cơ bản</div>
+          <p class="text-slate-600 italic">"Giải thích cho tôi khái niệm Chu kỳ bán rã là gì?"</p>
+        </div>
+        <div class="bg-amber-50 border border-amber-100 rounded-lg p-4 text-sm">
+          <div class="font-medium text-amber-700 mb-2">Cải tiến</div>
+          <p class="text-slate-600">Xác định đối tượng (học sinh không có nền vật lý), yêu cầu ngôn ngữ dễ hiểu, không chuyên ngành.</p>
+        </div>
+        <div class="bg-green-50 border border-green-100 rounded-lg p-4 text-sm">
+          <div class="font-medium text-green-700 mb-2">Nâng cao</div>
+          <p class="text-slate-600">Few-shot với ví dụ Ái kỷ & Marxism; CoT 5 bước → Đơn giản hóa, Định nghĩa, Từ khóa, Ví dụ, Sai lầm phổ biến.</p>
+        </div>
+      </div>
+    <div class="mt-6 space-y-2">
+      <p class="text-slate-500 text-sm mb-3">Kết quả ChatGPT khi thử từng mức prompt:</p>
+      <details class="prompt-screenshots">
+        <summary><span><span class="text-xs bg-red-50 text-red-600 px-2 py-0.5 rounded mr-2">Basic</span>Screenshots (2)</span><svg class="chevron w-5 h-5 text-sky-400 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg></summary>
+        <div class="prompt-screenshots-body">
+          <div class="project-gallery cols-2 mt-3">
+          <div class="project-media aspect-doc"><img src="images/bai-3/14.png" alt="Basic prompt 1" loading="lazy"></div>
+          <div class="project-media aspect-doc"><img src="images/bai-3/15.png" alt="Basic prompt 2" loading="lazy"></div>
+          </div>
+        </div>
+      </details>
+      <details class="prompt-screenshots">
+        <summary><span><span class="text-xs bg-amber-50 text-amber-700 px-2 py-0.5 rounded mr-2">Improved</span>Screenshots (2)</span><svg class="chevron w-5 h-5 text-sky-400 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg></summary>
+        <div class="prompt-screenshots-body">
+          <div class="project-gallery cols-2 mt-3">
+          <div class="project-media aspect-doc"><img src="images/bai-3/16.png" alt="Improved prompt 1" loading="lazy"></div>
+          <div class="project-media aspect-doc"><img src="images/bai-3/17.png" alt="Improved prompt 2" loading="lazy"></div>
+          </div>
+        </div>
+      </details>
+      <details class="prompt-screenshots">
+        <summary><span><span class="text-xs bg-green-50 text-green-700 px-2 py-0.5 rounded mr-2">Advanced</span>Screenshots (11)</span><svg class="chevron w-5 h-5 text-sky-400 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg></summary>
+        <div class="prompt-screenshots-body">
+          <div class="project-gallery cols-2 mt-3">
+          <div class="project-media aspect-doc"><img src="images/bai-3/18.png" alt="Few-shot / CoT 1" loading="lazy"></div>
+          <div class="project-media aspect-doc"><img src="images/bai-3/19.png" alt="Few-shot / CoT 2" loading="lazy"></div>
+          <div class="project-media aspect-doc"><img src="images/bai-3/20.png" alt="Few-shot / CoT 3" loading="lazy"></div>
+          <div class="project-media aspect-doc"><img src="images/bai-3/21.png" alt="Few-shot / CoT 4" loading="lazy"></div>
+          <div class="project-media aspect-doc"><img src="images/bai-3/22.png" alt="Few-shot / CoT 5" loading="lazy"></div>
+          <div class="project-media aspect-doc"><img src="images/bai-3/23.png" alt="Few-shot / CoT 6" loading="lazy"></div>
+          <div class="project-media aspect-doc"><img src="images/bai-3/24.png" alt="Few-shot / CoT 7" loading="lazy"></div>
+          <div class="project-media aspect-doc"><img src="images/bai-3/25.png" alt="Few-shot / CoT 8" loading="lazy"></div>
+          <div class="project-media aspect-doc"><img src="images/bai-3/26.png" alt="Few-shot / CoT 9" loading="lazy"></div>
+          <div class="project-media aspect-doc"><img src="images/bai-3/27.png" alt="Few-shot / CoT 10" loading="lazy"></div>
+          <div class="project-media aspect-doc"><img src="images/bai-3/28.png" alt="Few-shot / CoT 11" loading="lazy"></div>
+          </div>
+        </div>
+      </details>
+    </div>
+    </section>
+
+    <!-- Tác vụ 3 -->
+    <section class="mb-12">
+      <h2 class="text-xl font-bold text-slate-800 mb-1">Tác vụ 3: Tạo bộ câu hỏi ôn tập</h2>
+      <p class="text-slate-500 text-sm mb-6">Môn Huyết học — 50 câu MCQ</p>
+
+      <div class="space-y-3">
+        <div class="bg-white border border-sky-100 rounded-lg p-4 text-sm">
+          <span class="text-xs bg-red-50 text-red-600 px-2 py-0.5 rounded">Cơ bản</span>
+          <p class="mt-2 text-slate-600 italic">"Từ tài liệu tôi cung cấp tạo cho tôi 1 bộ câu hỏi trắc nghiệm"</p>
+        </div>
+        <div class="bg-white border border-sky-100 rounded-lg p-4 text-sm">
+          <span class="text-xs bg-amber-50 text-amber-700 px-2 py-0.5 rounded">Cải tiến</span>
+          <p class="mt-2 text-slate-600">Vai giảng viên, 50 câu mức khá+, tập trung phương pháp/khái niệm/kết quả, ngôn từ nghiêm túc.</p>
+        </div>
+        <div class="bg-white border border-sky-100 rounded-lg p-4 text-sm">
+          <span class="text-xs bg-green-50 text-green-700 px-2 py-0.5 rounded">Nâng cao — Few-shot</span>
+          <p class="mt-2 text-slate-600">2 ví dụ mẫu (Chấn thương sọ não & Định luật I Nhiệt động học) với độ khó, mức nhận thức và hướng dẫn trả lời.</p>
+        </div>
+        <div class="bg-white border border-sky-100 rounded-lg p-4 text-sm">
+          <span class="text-xs bg-green-50 text-green-700 px-2 py-0.5 rounded">Nâng cao — CoT</span>
+          <p class="mt-2 text-slate-600">5 bước chuẩn bị: phân tích cấu trúc chủ đề → ý tưởng cốt lõi → phân bố độ khó → mức nhận thức → lỗi sai phổ biến.</p>
+        </div>
+      </div>
+    <div class="mt-6 space-y-2">
+      <p class="text-slate-500 text-sm mb-3">Kết quả ChatGPT khi thử từng mức prompt:</p>
+      <details class="prompt-screenshots">
+        <summary><span><span class="text-xs bg-red-50 text-red-600 px-2 py-0.5 rounded mr-2">Basic</span>Screenshots (3)</span><svg class="chevron w-5 h-5 text-sky-400 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg></summary>
+        <div class="prompt-screenshots-body">
+          <div class="project-gallery cols-2 mt-3">
+          <div class="project-media aspect-doc"><img src="images/bai-3/29.png" alt="Basic prompt 1" loading="lazy"></div>
+          <div class="project-media aspect-doc"><img src="images/bai-3/30.png" alt="Basic prompt 2" loading="lazy"></div>
+          <div class="project-media aspect-doc"><img src="images/bai-3/31.png" alt="Basic prompt 3" loading="lazy"></div>
+          </div>
+        </div>
+      </details>
+      <details class="prompt-screenshots">
+        <summary><span><span class="text-xs bg-amber-50 text-amber-700 px-2 py-0.5 rounded mr-2">Improved</span>Screenshots (3)</span><svg class="chevron w-5 h-5 text-sky-400 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg></summary>
+        <div class="prompt-screenshots-body">
+          <div class="project-gallery cols-2 mt-3">
+          <div class="project-media aspect-doc"><img src="images/bai-3/32.png" alt="Improved prompt 1" loading="lazy"></div>
+          <div class="project-media aspect-doc"><img src="images/bai-3/33.png" alt="Improved prompt 2" loading="lazy"></div>
+          <div class="project-media aspect-doc"><img src="images/bai-3/34.png" alt="Improved prompt 3" loading="lazy"></div>
+          </div>
+        </div>
+      </details>
+      <details class="prompt-screenshots">
+        <summary><span><span class="text-xs bg-green-50 text-green-700 px-2 py-0.5 rounded mr-2">Advanced</span>Screenshots (13)</span><svg class="chevron w-5 h-5 text-sky-400 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg></summary>
+        <div class="prompt-screenshots-body">
+          <div class="project-gallery cols-2 mt-3">
+          <div class="project-media aspect-doc"><img src="images/bai-3/35.png" alt="Few-shot / CoT 1" loading="lazy"></div>
+          <div class="project-media aspect-doc"><img src="images/bai-3/36.png" alt="Few-shot / CoT 2" loading="lazy"></div>
+          <div class="project-media aspect-doc"><img src="images/bai-3/37.png" alt="Few-shot / CoT 3" loading="lazy"></div>
+          <div class="project-media aspect-doc"><img src="images/bai-3/38.png" alt="Few-shot / CoT 4" loading="lazy"></div>
+          <div class="project-media aspect-doc"><img src="images/bai-3/39.png" alt="Few-shot / CoT 5" loading="lazy"></div>
+          <div class="project-media aspect-doc"><img src="images/bai-3/40.png" alt="Few-shot / CoT 6" loading="lazy"></div>
+          <div class="project-media aspect-doc"><img src="images/bai-3/41.png" alt="Few-shot / CoT 7" loading="lazy"></div>
+          <div class="project-media aspect-doc"><img src="images/bai-3/42.png" alt="Few-shot / CoT 8" loading="lazy"></div>
+          <div class="project-media aspect-doc"><img src="images/bai-3/43.png" alt="Few-shot / CoT 9" loading="lazy"></div>
+          <div class="project-media aspect-doc"><img src="images/bai-3/44.png" alt="Few-shot / CoT 10" loading="lazy"></div>
+          <div class="project-media aspect-doc"><img src="images/bai-3/45.png" alt="Few-shot / CoT 11" loading="lazy"></div>
+          <div class="project-media aspect-doc"><img src="images/bai-3/46.png" alt="Few-shot / CoT 12" loading="lazy"></div>
+          <div class="project-media aspect-doc"><img src="images/bai-3/47.png" alt="Few-shot / CoT 13" loading="lazy"></div>
+          </div>
+        </div>
+      </details>
+    </div>
+    </section>
+
+    <!-- Phân tích -->
+    <section class="mb-10">
+      <h2 class="text-xl font-bold text-slate-800 mb-4">Phân tích: Tại sao prompt nâng cao hiệu quả hơn?</h2>
+      <div class="bg-white border border-sky-100 rounded-xl p-6 space-y-4 text-slate-600 leading-relaxed">
+        <p><strong>Prompt cơ bản</strong> giống giao tiếp với máy móc — AI chỉ đoán token tiếp theo mà không hiểu nhu cầu thực sự.</p>
+        <p><strong>Prompt nâng cao</strong> áp dụng mô hình <strong>CLEAR</strong>:</p>
+        <ul class="grid sm:grid-cols-2 gap-2 text-sm">
+          <li class="bg-sky-50 rounded p-3"><strong>C</strong> — Context (bối cảnh)</li>
+          <li class="bg-sky-50 rounded p-3"><strong>L</strong> — Length (độ dài)</li>
+          <li class="bg-sky-50 rounded p-3"><strong>E</strong> — Examples (ví dụ mẫu)</li>
+          <li class="bg-sky-50 rounded p-3"><strong>A</strong> — Audience (đối tượng)</li>
+          <li class="bg-sky-50 rounded p-3 sm:col-span-2"><strong>R</strong> — Role (vai trò)</li>
+        </ul>
+        <p><strong>Few-shot</strong> giúp AI học phong cách trả lời; <strong>Chain-of-Thought</strong> tạo kết quả logic, có thể kiểm soát và tinh chỉnh qua các lượt tiếp theo.</p>
+      </div>
+    </section>
+
+    <!-- Nguyên tắc -->
+    <section>
+      <h2 class="text-xl font-bold text-slate-800 mb-4">Nguyên tắc viết prompt hiệu quả</h2>
+      <ul class="space-y-3">
+        <li class="flex gap-3 bg-white border border-sky-100 rounded-lg p-4 text-sm">
+          <span class="text-sky-500 font-bold">01</span>
+          <span>Đưa ra nhiệm vụ rõ ràng, từ ngữ không mang nghĩa nước đôi</span>
+        </li>
+        <li class="flex gap-3 bg-white border border-sky-100 rounded-lg p-4 text-sm">
+          <span class="text-sky-500 font-bold">02</span>
+          <span>Cung cấp bối cảnh: vai trò, tình huống, dữ liệu đầu vào</span>
+        </li>
+        <li class="flex gap-3 bg-white border border-sky-100 rounded-lg p-4 text-sm">
+          <span class="text-sky-500 font-bold">03</span>
+          <span>Định dạng đầu ra bằng ví dụ mẫu, giới hạn số từ</span>
+        </li>
+        <li class="flex gap-3 bg-white border border-sky-100 rounded-lg p-4 text-sm">
+          <span class="text-sky-500 font-bold">04</span>
+          <span>Giới hạn phạm vi kiến thức AI, tránh hallucination</span>
+        </li>
+        <li class="flex gap-3 bg-white border border-sky-100 rounded-lg p-4 text-sm">
+          <span class="text-sky-500 font-bold">05</span>
+          <span>Có thể dùng tiếng Anh cho kết quả chuyên sâu hơn</span>
+        </li>
+      </ul>
+    </section>
+
+
+  </article>
+
+  <!-- EDIT: Footer — your name -->
+  <footer class="bg-slate-800 text-slate-400 py-10">
+    <div class="max-w-5xl mx-auto px-4 text-center text-sm">
+      <p class="text-slate-300 font-medium">Nông Thị Tâm — Portfolio</p>
+    </div>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+</html>

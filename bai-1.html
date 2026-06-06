@@ -1,0 +1,167 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Exercise 1 | Portfolio</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="css/custom.css">
+</head>
+<body class="bg-slate-50 text-slate-700 antialiased">
+
+  <header class="sticky top-0 z-50 bg-white/90 backdrop-blur border-b border-sky-100">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6">
+      <div class="flex items-center justify-between h-16">
+        <a href="index.html" class="text-lg font-semibold text-sky-700">Portfolio</a>
+        <nav class="hidden md:flex items-center gap-8 text-sm text-slate-600">
+          <a href="index.html" class="nav-link">About</a>
+          <a href="du-an.html" class="nav-link">Projects</a>
+          <a href="tong-ket.html" class="nav-link">About Me</a>
+        </nav>
+        <button id="menu-btn" class="md:hidden p-2 text-sky-600" aria-label="Open menu">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+        </button>
+      </div>
+      <nav id="mobile-menu" class="hidden md:hidden pb-4 flex flex-col gap-3 text-sm">
+        <a href="index.html">About</a>
+        <a href="du-an.html">Projects</a>
+        <a href="tong-ket.html">About Me</a>
+      </nav>
+    </div>
+  </header>
+
+  <article class="max-w-5xl mx-auto px-4 sm:px-6 py-12 sm:py-16">
+    <a href="du-an.html" class="text-sm text-sky-600 hover:text-sky-700 mb-6 inline-block">← Back to Projects</a>
+
+    <span class="text-xs font-medium text-sky-600 bg-sky-50 px-2.5 py-1 rounded">Exercise 1</span>
+    <h1 class="text-3xl font-bold text-slate-800 mt-4 mb-2">Thao tác cơ bản với tệp tin và thư mục</h1>
+    <p class="text-slate-500 mb-8">Máy tính và các thiết bị ngoại vi</p>
+
+    <div class="project-media aspect-video mb-8">
+      <img src="images/bai-1-cover.png" alt="Exercise 1 cover">
+    </div>
+
+    <div class="bg-sky-50 border border-sky-100 rounded-xl p-6 mb-8">
+      <h2 class="font-semibold text-sky-700 mb-2">Objective</h2>
+      <p class="text-slate-600 leading-relaxed">Thực hành các thao tác quản lý tệp tin và thư mục cơ bản trên hệ điều hành Windows, xây dựng cấu trúc thư mục khoa học và quy tắc đặt tên tệp hợp lý.</p>
+    </div>
+
+    <section class="mb-10">
+      <h2 class="text-xl font-bold text-slate-800 mb-4">Implementation Process</h2>
+      <p class="text-slate-600 leading-relaxed mb-6">Em đã hoàn thành 12 bước thao tác trên File Explorer, từ tạo thư mục làm việc đến khôi phục tệp từ Thùng rác:</p>
+
+      <ol class="space-y-4">
+        <li class="flex gap-4 bg-white rounded-lg border border-sky-100 p-4">
+          <span class="shrink-0 w-8 h-8 bg-sky-100 text-sky-700 rounded-full flex items-center justify-center text-sm font-semibold">1</span>
+          <div><strong>Mở File Explorer</strong> — Nhấn Windows + E hoặc biểu tượng thư mục trên thanh tác vụ.</div>
+        </li>
+        <li class="flex gap-4 bg-white rounded-lg border border-sky-100 p-4">
+          <span class="shrink-0 w-8 h-8 bg-sky-100 text-sky-700 rounded-full flex items-center justify-center text-sm font-semibold">2</span>
+          <div><strong>Truy cập ổ đĩa</strong> — Chọn This PC → ổ D:/E: hoặc Documents nếu chỉ có ổ C:.</div>
+        </li>
+        <li class="flex gap-4 bg-white rounded-lg border border-sky-100 p-4">
+          <span class="shrink-0 w-8 h-8 bg-sky-100 text-sky-700 rounded-full flex items-center justify-center text-sm font-semibold">3</span>
+          <div><strong>Tạo thư mục</strong> — Chuột phải → New → Folder, đặt tên <code class="bg-sky-50 text-sky-700 px-1 rounded text-sm">ThucHanh_hotensinhvien</code>.</div>
+        </li>
+        <li class="flex gap-4 bg-white rounded-lg border border-sky-100 p-4">
+          <span class="shrink-0 w-8 h-8 bg-sky-100 text-sky-700 rounded-full flex items-center justify-center text-sm font-semibold">4–5</span>
+          <div><strong>Tạo tệp văn bản</strong> — Tạo <code class="bg-sky-50 text-sky-700 px-1 rounded text-sm">GhiChu.txt</code>, sau đó đổi tên thành <code class="bg-sky-50 text-sky-700 px-1 rounded text-sm">GhiChuQuanTrong.txt</code>.</div>
+        </li>
+        <li class="flex gap-4 bg-white rounded-lg border border-sky-100 p-4">
+          <span class="shrink-0 w-8 h-8 bg-sky-100 text-sky-700 rounded-full flex items-center justify-center text-sm font-semibold">7</span>
+          <div><strong>Tạo thư mục con</strong> — Tạo thư mục <code class="bg-sky-50 text-sky-700 px-1 rounded text-sm">TaiLieu</code> bên trong thư mục chính.</div>
+        </li>
+        <li class="flex gap-4 bg-white rounded-lg border border-sky-100 p-4">
+          <span class="shrink-0 w-8 h-8 bg-sky-100 text-sky-700 rounded-full flex items-center justify-center text-sm font-semibold">8–9</span>
+          <div><strong>Sao chép & Di chuyển</strong> — Copy/Paste tệp vào TaiLieu; Cut/Paste tệp <code class="bg-sky-50 text-sky-700 px-1 rounded text-sm">DiChuyen.txt</code>.</div>
+        </li>
+        <li class="flex gap-4 bg-white rounded-lg border border-sky-100 p-4">
+          <span class="shrink-0 w-8 h-8 bg-sky-100 text-sky-700 rounded-full flex items-center justify-center text-sm font-semibold">10–12</span>
+          <div><strong>Xóa & Khôi phục</strong> — Xóa thông thường (Recycle Bin), xóa vĩnh viễn (Shift+Delete), khôi phục từ Thùng rác.</div>
+        </li>
+      </ol>
+    </section>
+
+    <section class="mb-10">
+      <h2 class="text-xl font-bold text-slate-800 mb-4">Folder Structure</h2>
+      <div class="bg-slate-800 text-sky-100 rounded-xl p-6 font-mono text-sm leading-relaxed">
+        <pre>ThucHanh_NongThiTam/
+├── GhiChuQuanTrong.txt
+└── TaiLieu/
+    ├── GhiChuQuanTrong.txt  (bản sao)
+    └── DiChuyen.txt</pre>
+      </div>
+      <p class="text-slate-500 text-sm mt-3">Quy tắc đặt tên: không dấu, không khoảng trắng, mô tả rõ nội dung tệp.</p>
+    </section>
+
+    <section>
+      <h2 class="text-xl font-bold text-slate-800 mb-4">Screenshots</h2>
+      <p class="text-slate-500 text-sm mb-6">Ảnh minh họa từng bước thao tác trên File Explorer.</p>
+      <div class="space-y-4">
+    <div class="step-screenshot-group">
+      <h3>Bước 1–2: Mở File Explorer & truy cập ổ đĩa</h3>
+      <div class="project-gallery cols-2">
+        <div class="project-media aspect-doc"><img src="images/bai-1/01.png" alt="Step 1" loading="lazy"></div>
+        <div class="project-media aspect-doc"><img src="images/bai-1/02.png" alt="Step 2" loading="lazy"></div>
+      </div>
+    </div>
+    <div class="step-screenshot-group">
+      <h3>Bước 3: Tạo thư mục ThucHanh</h3>
+      <div class="project-gallery cols-2">
+        <div class="project-media aspect-doc"><img src="images/bai-1/03.png" alt="Create folder" loading="lazy"></div>
+      </div>
+    </div>
+    <div class="step-screenshot-group">
+      <h3>Bước 4–6: Tạo & đổi tên tệp</h3>
+      <div class="project-gallery cols-2">
+        <div class="project-media aspect-doc"><img src="images/bai-1/04.png" alt="Step 4" loading="lazy"></div>
+        <div class="project-media aspect-doc"><img src="images/bai-1/05.png" alt="Step 5" loading="lazy"></div>
+        <div class="project-media aspect-doc"><img src="images/bai-1/06.png" alt="Step 6" loading="lazy"></div>
+      </div>
+    </div>
+    <div class="step-screenshot-group">
+      <h3>Bước 7: Tạo thư mục con TaiLieu</h3>
+      <div class="project-gallery cols-2">
+        <div class="project-media aspect-doc"><img src="images/bai-1/07.png" alt="Subfolder TaiLieu" loading="lazy"></div>
+      </div>
+    </div>
+    <div class="step-screenshot-group">
+      <h3>Bước 8–10: Sao chép tệp</h3>
+      <div class="project-gallery cols-2">
+        <div class="project-media aspect-doc"><img src="images/bai-1/08.png" alt="Copy step 8" loading="lazy"></div>
+        <div class="project-media aspect-doc"><img src="images/bai-1/09.png" alt="Copy step 9" loading="lazy"></div>
+        <div class="project-media aspect-doc"><img src="images/bai-1/10.png" alt="Copy step 10" loading="lazy"></div>
+      </div>
+    </div>
+    <div class="step-screenshot-group">
+      <h3>Bước 11–13: Di chuyển tệp</h3>
+      <div class="project-gallery cols-2">
+        <div class="project-media aspect-doc"><img src="images/bai-1/11.png" alt="Move step 11" loading="lazy"></div>
+        <div class="project-media aspect-doc"><img src="images/bai-1/12.png" alt="Move step 12" loading="lazy"></div>
+        <div class="project-media aspect-doc"><img src="images/bai-1/13.png" alt="Move step 13" loading="lazy"></div>
+      </div>
+    </div>
+    <div class="step-screenshot-group">
+      <h3>Bước 10–12: Xóa & khôi phục</h3>
+      <div class="project-gallery cols-2">
+        <div class="project-media aspect-doc"><img src="images/bai-1/14.png" alt="Delete/restore 14" loading="lazy"></div>
+        <div class="project-media aspect-doc"><img src="images/bai-1/15.png" alt="Delete/restore 15" loading="lazy"></div>
+        <div class="project-media aspect-doc"><img src="images/bai-1/16.png" alt="Delete/restore 16" loading="lazy"></div>
+        <div class="project-media aspect-doc"><img src="images/bai-1/17.png" alt="Delete/restore 17" loading="lazy"></div>
+        <div class="project-media aspect-doc"><img src="images/bai-1/18.png" alt="Delete/restore 18" loading="lazy"></div>
+      </div>
+    </div>
+      </div>
+    </section>
+
+  </article>
+
+  <!-- EDIT: Footer — your name -->
+  <footer class="bg-slate-800 text-slate-400 py-10">
+    <div class="max-w-5xl mx-auto px-4 text-center text-sm">
+      <p class="text-slate-300 font-medium">Nông Thị Tâm — Portfolio</p>
+    </div>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+</html>

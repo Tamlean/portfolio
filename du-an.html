@@ -1,0 +1,376 @@
+﻿<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Projects | Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              primary: {
+                50: "#f0f9ff",
+                100: "#e0f2fe",
+                500: "#0ea5e9",
+                600: "#0284c7",
+                700: "#0369a1",
+              },
+            },
+          },
+        },
+      };
+    </script>
+    <link rel="stylesheet" href="css/custom.css" />
+  </head>
+  <body class="bg-slate-50 text-slate-700 antialiased">
+    <!-- EDIT: Site name in header -->
+    <header
+      class="sticky top-0 z-50 bg-white/90 backdrop-blur border-b border-sky-100"
+    >
+      <div class="max-w-5xl mx-auto px-4 sm:px-6">
+        <div class="flex items-center justify-between h-16">
+          <a
+            href="index.html"
+            class="text-lg font-semibold text-sky-700 tracking-tight"
+            >Portfolio</a
+          >
+          <nav class="hidden md:flex items-center gap-8 text-sm text-slate-600">
+            <a href="index.html" class="nav-link">About</a>
+            <a href="du-an.html" class="nav-link">Projects</a>
+            <a href="tong-ket.html" class="nav-link">About Me</a>
+          </nav>
+          <button
+            id="menu-btn"
+            class="md:hidden p-2 text-sky-600"
+            aria-label="Open menu"
+          >
+            <svg
+              class="w-6 h-6"
+              fill="none"
+              stroke="currentColor"
+              viewBox="0 0 24 24"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M4 6h16M4 12h16M4 18h16"
+              />
+            </svg>
+          </button>
+        </div>
+        <nav
+          id="mobile-menu"
+          class="hidden md:hidden pb-4 flex flex-col gap-3 text-sm"
+        >
+          <a href="index.html" class="text-slate-600">About</a>
+          <a href="du-an.html" class="text-sky-700 font-medium">Projects</a>
+          <a href="tong-ket.html" class="text-slate-600">About Me</a>
+        </nav>
+      </div>
+    </header>
+
+    <section class="hero-gradient py-14 sm:py-20">
+      <div class="max-w-5xl mx-auto px-4 sm:px-6 observe">
+        <h1 class="text-3xl sm:text-4xl font-bold text-slate-800 mb-4">
+          Projects
+        </h1>
+        <p class="text-slate-600 max-w-2xl leading-relaxed">
+          A collection of 6 practical exercises from the course, each presenting
+          objectives, implementation process, and final deliverables.
+        </p>
+      </div>
+    </section>
+
+    <section class="py-12 sm:py-16">
+      <div class="max-w-5xl mx-auto px-4 sm:px-6 space-y-6">
+        <article
+          class="observe bg-white rounded-xl border border-sky-100 shadow-sm overflow-hidden card-hover"
+        >
+          <div
+            class="project-media aspect-video border-0 border-b border-sky-100 rounded-none max-h-52"
+            data-project-img
+          >
+            <img src="images/bai-1-cover.png" alt="Exercise 1" />
+            <div data-img-fallback class="project-media-fallback">
+              <code class="text-xs bg-white/60 px-2 py-0.5 rounded"
+                >images/bai-1-cover.png</code
+              >
+            </div>
+          </div>
+          <div class="p-6 sm:p-8">
+            <div class="flex flex-wrap items-start justify-between gap-4">
+              <div>
+                <span
+                  class="text-xs font-medium text-sky-600 bg-sky-50 px-2.5 py-1 rounded"
+                  >Exercise 1</span
+                >
+                <h2 class="text-xl font-bold text-slate-800 mt-3">
+                  Thao tác cơ bản với tệp tin và thư mục
+                </h2>
+                <p class="text-sm text-slate-500 mt-1">
+                  Máy tính và các thiết bị ngoại vi
+                </p>
+              </div>
+              <a
+                href="bai-1.html"
+                class="shrink-0 px-4 py-2 text-sm bg-sky-600 text-white rounded-lg hover:bg-sky-700 transition"
+                >Details</a
+              >
+            </div>
+            <p class="text-slate-600 mt-4 leading-relaxed">
+              <strong>Objective:</strong> Thực hành các thao tác cơ bản quản lý
+              tệp và thư mục trên Windows — tạo, đổi tên, sao chép, di chuyển,
+              xóa và khôi phục tệp.
+            </p>
+            <p class="text-slate-600 mt-2 leading-relaxed">
+              <strong>Summary:</strong> Hoàn thành 12 bước thao tác từ mở File
+              Explorer đến khôi phục tệp từ Thùng rác, xây dựng cấu trúc thư mục
+              <code class="text-sky-700 bg-sky-50 px-1 rounded text-sm"
+                >ThucHanh_hotensinhvien</code
+              >
+              khoa học.
+            </p>
+          </div>
+        </article>
+
+        <article
+          class="observe bg-white rounded-xl border border-sky-100 shadow-sm overflow-hidden card-hover"
+        >
+          <div
+            class="project-media aspect-video border-0 border-b border-sky-100 rounded-none max-h-52"
+            data-project-img
+          >
+            <img src="images/bai-2-cover.png" alt="Exercise 2" />
+            <div data-img-fallback class="project-media-fallback">
+              <code class="text-xs bg-white/60 px-2 py-0.5 rounded"
+                >images/bai-2-cover.png</code
+              >
+            </div>
+          </div>
+          <div class="p-6 sm:p-8">
+            <div class="flex flex-wrap items-start justify-between gap-4">
+              <div>
+                <span
+                  class="text-xs font-medium text-sky-600 bg-sky-50 px-2.5 py-1 rounded"
+                  >Exercise 2</span
+                >
+                <h2 class="text-xl font-bold text-slate-800 mt-3">
+                  Khai thác dữ liệu và thông tin
+                </h2>
+                <p class="text-sm text-slate-500 mt-1">
+                  Tìm kiếm & đánh giá thông tin học thuật
+                </p>
+              </div>
+              <a
+                href="bai-2.html"
+                class="shrink-0 px-4 py-2 text-sm bg-sky-600 text-white rounded-lg hover:bg-sky-700 transition"
+                >Details</a
+              >
+            </div>
+            <p class="text-slate-600 mt-4 leading-relaxed">
+              <strong>Objective:</strong> Tìm kiếm thông tin học thuật về chủ đề
+              IGRA trong chẩn đoán Lao, thu thập ≥10 tài liệu và đánh giá độ tin
+              cậy.
+            </p>
+            <p class="text-slate-600 mt-2 leading-relaxed">
+              <strong>Summary:</strong> Thu thập tài liệu từ Google Scholar,
+              PubMed, WHO, CDC và tạo bảng xếp hạng độ tin cậy theo tiêu chí tác
+              giả, phương pháp, cập nhật.
+            </p>
+          </div>
+        </article>
+
+        <article
+          class="observe bg-white rounded-xl border border-sky-100 shadow-sm overflow-hidden card-hover"
+        >
+          <div
+            class="project-media aspect-video border-0 border-b border-sky-100 rounded-none max-h-52"
+            data-project-img
+          >
+            <img src="images/bai-3-cover.png" alt="Exercise 3" />
+            <div data-img-fallback class="project-media-fallback">
+              <code class="text-xs bg-white/60 px-2 py-0.5 rounded"
+                >images/bai-3-cover.png</code
+              >
+            </div>
+          </div>
+          <div class="p-6 sm:p-8">
+            <div class="flex flex-wrap items-start justify-between gap-4">
+              <div>
+                <span
+                  class="text-xs font-medium text-sky-600 bg-sky-50 px-2.5 py-1 rounded"
+                  >Exercise 3</span
+                >
+                <h2 class="text-xl font-bold text-slate-800 mt-3">
+                  Viết Prompt hiệu quả
+                </h2>
+                <p class="text-sm text-slate-500 mt-1">
+                  Tổng quan về trí tuệ nhân tạo
+                </p>
+              </div>
+              <a
+                href="bai-3.html"
+                class="shrink-0 px-4 py-2 text-sm bg-sky-600 text-white rounded-lg hover:bg-sky-700 transition"
+                >Details</a
+              >
+            </div>
+            <p class="text-slate-600 mt-4 leading-relaxed">
+              <strong>Objective:</strong> So sánh prompt cơ bản, cải tiến và
+              nâng cao (Few-shot, Chain-of-Thought) qua 3 tác vụ học tập.
+            </p>
+            <p class="text-slate-600 mt-2 leading-relaxed">
+              <strong>Summary:</strong> Thử nghiệm với ChatGPT, phân tích hiệu
+              quả theo mô hình CLEAR và tổng hợp nguyên tắc viết prompt.
+            </p>
+          </div>
+        </article>
+
+        <article
+          class="observe bg-white rounded-xl border border-sky-100 shadow-sm overflow-hidden card-hover"
+        >
+          <div
+            class="project-media aspect-video border-0 border-b border-sky-100 rounded-none max-h-52"
+            data-project-img
+          >
+            <img src="images/bai-4-cover.png" alt="Exercise 4" />
+            <div data-img-fallback class="project-media-fallback">
+              <code class="text-xs bg-white/60 px-2 py-0.5 rounded"
+                >images/bai-4-cover.png</code
+              >
+            </div>
+          </div>
+          <div class="p-6 sm:p-8">
+            <div class="flex flex-wrap items-start justify-between gap-4">
+              <div>
+                <span
+                  class="text-xs font-medium text-sky-600 bg-sky-50 px-2.5 py-1 rounded"
+                  >Exercise 4</span
+                >
+                <h2 class="text-xl font-bold text-slate-800 mt-3">
+                  Hợp tác trực tuyến
+                </h2>
+                <p class="text-sm text-slate-500 mt-1">
+                  Giao tiếp và hợp tác trong môi trường số
+                </p>
+              </div>
+              <a
+                href="bai-4.html"
+                class="shrink-0 px-4 py-2 text-sm bg-sky-600 text-white rounded-lg hover:bg-sky-700 transition"
+                >Details</a
+              >
+            </div>
+            <p class="text-slate-600 mt-4 leading-relaxed">
+              <strong>Objective:</strong> Sử dụng công cụ hợp tác trực tuyến cho
+              dự án nhóm — Trello, Google Docs, Google Drive, Zalo.
+            </p>
+            <p class="text-slate-600 mt-2 leading-relaxed">
+              <strong>Summary:</strong> Quản lý nhiệm vụ trên Trello, soạn thảo
+              cộng tác Google Docs, lưu trữ Drive và giao tiếp nhóm qua Zalo.
+            </p>
+          </div>
+        </article>
+
+        <article
+          class="observe bg-white rounded-xl border border-sky-100 shadow-sm overflow-hidden card-hover"
+        >
+          <div
+            class="project-media aspect-video border-0 border-b border-sky-100 rounded-none max-h-52"
+          >
+            <img src="images/bai-5-cover.png" alt="Exercise 5" />
+          </div>
+          <div class="p-6 sm:p-8">
+            <div class="flex flex-wrap items-start justify-between gap-4">
+              <div>
+                <span
+                  class="text-xs font-medium text-sky-600 bg-sky-50 px-2.5 py-1 rounded"
+                  >Exercise 5</span
+                >
+                <h2 class="text-xl font-bold text-slate-800 mt-3">
+                  Sáng tạo nội dung số
+                </h2>
+                <p class="text-sm text-slate-500 mt-1">
+                  Sử dụng AI hỗ trợ sáng tạo nội dung
+                </p>
+              </div>
+              <a
+                href="bai-5.html"
+                class="shrink-0 px-4 py-2 text-sm bg-sky-600 text-white rounded-lg hover:bg-sky-700 transition"
+                >Details</a
+              >
+            </div>
+            <p class="text-slate-600 mt-4 leading-relaxed">
+              <strong>Objective:</strong> Tạo infographic chủ đề y tế bằng Google
+              Gemini, DALL·E và Canva AI.
+            </p>
+            <p class="text-slate-600 mt-2 leading-relaxed">
+              <strong>Summary:</strong> Infographic
+              <em>Tác hại của thiếu ngủ ảnh hưởng lên cơ thể</em> — kết hợp nội
+              dung, hình minh họa và bố cục thiết kế.
+            </p>
+          </div>
+        </article>
+
+        <article
+          class="observe bg-white rounded-xl border border-sky-100 shadow-sm overflow-hidden card-hover"
+        >
+          <div
+            class="project-media aspect-video border-0 border-b border-sky-100 rounded-none max-h-52"
+            data-project-img
+          >
+            <img src="images/bai-6-cover.png" alt="Exercise 6" />
+            <div data-img-fallback class="project-media-fallback">
+              <code class="text-xs bg-white/60 px-2 py-0.5 rounded"
+                >images/bai-6-cover.png</code
+              >
+            </div>
+          </div>
+          <div class="p-6 sm:p-8">
+            <div class="flex flex-wrap items-start justify-between gap-4">
+              <div>
+                <span
+                  class="text-xs font-medium text-sky-600 bg-sky-50 px-2.5 py-1 rounded"
+                  >Exercise 6</span
+                >
+                <h2 class="text-xl font-bold text-slate-800 mt-3">
+                  AI có trách nhiệm
+                </h2>
+                <p class="text-sm text-slate-500 mt-1">
+                  An toàn và liêm chính học thuật
+                </p>
+              </div>
+              <a
+                href="bai-6.html"
+                class="shrink-0 px-4 py-2 text-sm bg-sky-600 text-white rounded-lg hover:bg-sky-700 transition"
+                >Details</a
+              >
+            </div>
+            <p class="text-slate-600 mt-4 leading-relaxed">
+              <strong>Objective:</strong> Nghiên cứu chính sách AI của trường,
+              thực hành sử dụng AI có trách nhiệm và xây dựng bộ nguyên tắc cá
+              nhân.
+            </p>
+            <p class="text-slate-600 mt-2 leading-relaxed">
+              <strong>Summary:</strong> Phân tích chính sách ĐHQGHN, ứng dụng AI
+              vào tổng hợp tài liệu y khoa và đề xuất 6 nguyên tắc sử dụng AI có
+              trách nhiệm.
+            </p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- EDIT: Footer — your name, course, university, year -->
+    <footer class="bg-slate-800 text-slate-400 py-10">
+      <div class="max-w-5xl mx-auto px-4 sm:px-6 text-center text-sm">
+        <p class="text-slate-300 font-medium mb-1">
+          Nông Thị Tâm — Portfolio
+        </p>
+      </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+  </body>
+</html>

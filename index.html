@@ -1,0 +1,418 @@
+﻿<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- EDIT: Page title in browser tab -->
+    <title>Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              primary: {
+                50: "#f0f9ff",
+                100: "#e0f2fe",
+                500: "#0ea5e9",
+                600: "#0284c7",
+                700: "#0369a1",
+              },
+            },
+          },
+        },
+      };
+    </script>
+    <link rel="stylesheet" href="css/custom.css" />
+  </head>
+  <body class="bg-slate-50 text-slate-700 antialiased">
+    <!-- ========== SITE HEADER ========== -->
+    <header
+      class="sticky top-0 z-50 bg-white/90 backdrop-blur border-b border-sky-100"
+    >
+      <div class="max-w-5xl mx-auto px-4 sm:px-6">
+        <div class="flex items-center justify-between h-16">
+          <a
+            href="index.html"
+            class="text-lg font-semibold text-sky-700 tracking-tight"
+            >Portfolio</a
+          >
+          <nav class="hidden md:flex items-center gap-8 text-sm text-slate-600">
+            <a href="index.html" class="nav-link">About</a>
+            <a href="du-an.html" class="nav-link">Projects</a>
+            <a href="tong-ket.html" class="nav-link">About Me</a>
+          </nav>
+          <button
+            id="menu-btn"
+            class="md:hidden p-2 text-sky-600"
+            aria-label="Open menu"
+          >
+            <svg
+              class="w-6 h-6"
+              fill="none"
+              stroke="currentColor"
+              viewBox="0 0 24 24"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M4 6h16M4 12h16M4 18h16"
+              />
+            </svg>
+          </button>
+        </div>
+        <nav
+          id="mobile-menu"
+          class="hidden md:hidden pb-4 flex flex-col gap-3 text-sm"
+        >
+          <a href="index.html" class="text-sky-700 font-medium">About</a>
+          <a href="du-an.html" class="text-slate-600">Projects</a>
+          <a href="tong-ket.html" class="text-slate-600">About Me</a>
+        </nav>
+      </div>
+    </header>
+
+    <!-- ========== HERO / PROFILE ========== -->
+    <section class="hero-gradient py-20 sm:py-28">
+      <div class="max-w-5xl mx-auto px-4 sm:px-6 text-center observe">
+        <div
+          class="w-28 h-28 rounded-full mx-auto mb-6 overflow-hidden project-media aspect-square border-2 border-dashed border-sky-300"
+          data-project-img
+          style="border-radius: 9999px"
+        >
+          <img src="images/avatar.png" alt="Profile photo" />
+          <div data-img-fallback class="project-media-fallback">
+            <svg
+              class="w-12 h-12 text-sky-400 opacity-60"
+              fill="none"
+              stroke="currentColor"
+              viewBox="0 0 24 24"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="1.5"
+                d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z"
+              />
+            </svg>
+          </div>
+        </div>
+        <p
+          class="text-sky-600 text-sm font-medium tracking-wide uppercase mb-4"
+        >
+          Portfolio
+        </p>
+        <h1
+          class="text-4xl sm:text-5xl font-bold text-slate-800 mb-6 leading-tight"
+        >
+          Nông Thị Tâm
+        </h1>
+        <p class="text-lg text-slate-600 max-w-2xl mx-auto leading-relaxed">
+          Kỹ thuật Xét nghiệm Y học<br />
+          <span class="text-slate-500 text-base"
+            >Mã sinh viên · 23100489</span
+          >
+        </p>
+        <div class="mt-10 flex flex-wrap justify-center gap-4">
+          <a
+            href="du-an.html"
+            class="px-6 py-3 bg-sky-600 text-white rounded-lg text-sm font-medium hover:bg-sky-700 transition"
+            >View Projects</a
+          >
+          <a
+            href="tong-ket.html"
+            class="px-6 py-3 bg-white text-sky-700 border border-sky-200 rounded-lg text-sm font-medium hover:bg-sky-50 transition"
+            >About me</a
+          >
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== ABOUT SECTION ========== -->
+    <section class="py-16 sm:py-20">
+      <div class="max-w-5xl mx-auto px-4 sm:px-6">
+        <div class="grid md:grid-cols-3 gap-8">
+          <div class="md:col-span-1 observe">
+            <h2 class="text-2xl font-bold text-slate-800 mb-2">Về bản thân</h2>
+            <div class="w-12 h-1 bg-sky-400 rounded mb-6"></div>
+            <p class="leading-relaxed">
+              Tôi là sinh viên năm ba ngành Kỹ thuật Xét nghiệm Y học với niềm đam mê dành cho khoa học y sinh và lĩnh vực chăm sóc sức khỏe. Tôi đặc biệt quan tâm đến vai trò của xét nghiệm y học trong chẩn đoán bệnh, hỗ trợ điều trị và nâng cao chất lượng chăm sóc người bệnh. Điều thúc đẩy tôi không ngừng cố gắng là cơ hội được học hỏi, phát triển chuyên môn và đóng góp những giá trị tích cực cho ngành y tế trong tương lai.
+            </p>
+          </div>
+          <div class="md:col-span-2 space-y-6 observe">
+            <div
+              class="bg-white rounded-xl border border-sky-100 p-6 shadow-sm"
+            >
+              <h3 class="font-semibold text-sky-700 mb-3">
+                Sở thích & Định hướng
+              </h3>
+              <p class="leading-relaxed">
+                Tôi yêu thích nhảy múa, chơi guitar và quan sát thế giới xung quanh. Những sở thích này giúp tôi duy trì sự sáng tạo và tinh thần học hỏi. Trong tương lai, tôi mong muốn trở thành một giảng viên và nhà nghiên cứu trong lĩnh vực xét nghiệm y học.
+              </p>
+            </div>
+            <div
+              class="bg-white rounded-xl border border-sky-100 p-6 shadow-sm"
+            >
+              <h3 class="font-semibold text-sky-700 mb-3">Mục tiêu học tập</h3>
+              <ul class="space-y-2 list-disc list-inside leading-relaxed">
+                <li>Phát triển kỹ năng số thông qua việc sử dụng hiệu quả các công cụ và nền tảng công nghệ để tổ chức, quản lý và trình bày thông tin học tập một cách chuyên nghiệp.</li>
+                <li>Nâng cao khả năng tìm kiếm, đánh giá và khai thác các nguồn thông tin học thuật và y khoa đáng tin cậy, đồng thời rèn luyện tư duy phản biện trong học tập và nghiên cứu.</li>
+                <li>Ứng dụng trí tuệ nhân tạo (AI) và các công cụ hợp tác trực tuyến một cách có trách nhiệm nhằm nâng cao hiệu quả học tập, hỗ trợ sáng tạo nội dung và phát triển kỹ năng giải quyết vấn đề trong lĩnh vực y dược.</li>
+              </ul>
+            </div>
+            <div
+              class="bg-white rounded-xl border border-sky-100 p-6 shadow-sm"
+            >
+              <h3 class="font-semibold text-sky-700 mb-3">Mục đích Portfolio</h3>
+              <p class="leading-relaxed">
+                Portfolio này được xây dựng nhằm ghi lại quá trình học tập, phát triển kỹ năng và những kết quả đạt được trong suốt quá trình học tập. Đây cũng là cơ hội để tôi thể hiện năng lực, kinh nghiệm và định hướng nghề nghiệp của bản thân.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-16 bg-white border-t border-sky-50">
+      <div class="max-w-5xl mx-auto px-4 sm:px-6 observe">
+        <div class="flex items-end justify-between mb-10">
+          <div>
+            <h2 class="text-2xl font-bold text-slate-800">Projects</h2>
+            <p class="text-slate-500 mt-2">
+              6 practical exercises from the course
+            </p>
+          </div>
+          <a
+            href="du-an.html"
+            class="text-sm text-sky-600 hover:text-sky-700 font-medium hidden sm:block"
+            >View all →</a
+          >
+        </div>
+        <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+          <a
+            href="bai-1.html"
+            class="card-hover bg-slate-50 rounded-xl border border-sky-100 block overflow-hidden"
+          >
+            <div class="project-media project-media-card" data-project-img>
+              <img src="images/bai-1-cover.png" alt="Exercise 1" />
+              <div data-img-fallback class="project-media-fallback">
+                <svg
+                  class="w-8 h-8 opacity-50"
+                  fill="none"
+                  stroke="currentColor"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="1.5"
+                    d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z"
+                  />
+                </svg>
+              </div>
+            </div>
+            <div class="p-5">
+              <span
+                class="text-xs font-medium text-sky-600 bg-sky-50 px-2 py-1 rounded"
+                >Exercise 1</span
+              >
+              <h3 class="font-semibold text-slate-800 mt-3">
+                Thao tác tệp tin & thư mục
+              </h3>
+              <p class="text-sm text-slate-500 mt-2">
+                Quản lý tệp và thư mục trên Windows
+              </p>
+            </div>
+          </a>
+          <a
+            href="bai-2.html"
+            class="card-hover bg-slate-50 rounded-xl border border-sky-100 block overflow-hidden"
+          >
+            <div class="project-media project-media-card" data-project-img>
+              <img src="images/bai-2-cover.png" alt="Exercise 2" />
+              <div data-img-fallback class="project-media-fallback">
+                <svg
+                  class="w-8 h-8 opacity-50"
+                  fill="none"
+                  stroke="currentColor"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="1.5"
+                    d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z"
+                  />
+                </svg>
+              </div>
+            </div>
+            <div class="p-5">
+              <span
+                class="text-xs font-medium text-sky-600 bg-sky-50 px-2 py-1 rounded"
+                >Exercise 2</span
+              >
+              <h3 class="font-semibold text-slate-800 mt-3">
+                Khai thác dữ liệu
+              </h3>
+              <p class="text-sm text-slate-500 mt-2">
+                Tìm kiếm & đánh giá thông tin học thuật
+              </p>
+            </div>
+          </a>
+          <a
+            href="bai-3.html"
+            class="card-hover bg-slate-50 rounded-xl border border-sky-100 block overflow-hidden"
+          >
+            <div class="project-media project-media-card" data-project-img>
+              <img src="images/bai-3-cover.png" alt="Exercise 3" />
+              <div data-img-fallback class="project-media-fallback">
+                <svg
+                  class="w-8 h-8 opacity-50"
+                  fill="none"
+                  stroke="currentColor"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="1.5"
+                    d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z"
+                  />
+                </svg>
+              </div>
+            </div>
+            <div class="p-5">
+              <span
+                class="text-xs font-medium text-sky-600 bg-sky-50 px-2 py-1 rounded"
+                >Exercise 3</span
+              >
+              <h3 class="font-semibold text-slate-800 mt-3">
+                Viết Prompt hiệu quả
+              </h3>
+              <p class="text-sm text-slate-500 mt-2">
+                So sánh prompt cơ bản và nâng cao
+              </p>
+            </div>
+          </a>
+          <a
+            href="bai-4.html"
+            class="card-hover bg-slate-50 rounded-xl border border-sky-100 block overflow-hidden"
+          >
+            <div class="project-media project-media-card" data-project-img>
+              <img src="images/bai-4-cover.png" alt="Exercise 4" />
+              <div data-img-fallback class="project-media-fallback">
+                <svg
+                  class="w-8 h-8 opacity-50"
+                  fill="none"
+                  stroke="currentColor"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="1.5"
+                    d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z"
+                  />
+                </svg>
+              </div>
+            </div>
+            <div class="p-5">
+              <span
+                class="text-xs font-medium text-sky-600 bg-sky-50 px-2 py-1 rounded"
+                >Exercise 4</span
+              >
+              <h3 class="font-semibold text-slate-800 mt-3">
+                Hợp tác trực tuyến
+              </h3>
+              <p class="text-sm text-slate-500 mt-2">
+                Công cụ quản lý dự án nhóm
+              </p>
+            </div>
+          </a>
+          <a
+            href="bai-5.html"
+            class="card-hover bg-slate-50 rounded-xl border border-sky-100 block overflow-hidden"
+          >
+            <div class="project-media project-media-card" data-project-img>
+              <img src="images/bai-5-cover.png" alt="Exercise 5" />
+              <div data-img-fallback class="project-media-fallback">
+                <svg
+                  class="w-8 h-8 opacity-50"
+                  fill="none"
+                  stroke="currentColor"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="1.5"
+                    d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z"
+                  />
+                </svg>
+              </div>
+            </div>
+            <div class="p-5">
+              <span
+                class="text-xs font-medium text-sky-600 bg-sky-50 px-2 py-1 rounded"
+                >Exercise 5</span
+              >
+              <h3 class="font-semibold text-slate-800 mt-3">
+                Sáng tạo nội dung số
+              </h3>
+              <p class="text-sm text-slate-500 mt-2">
+                Infographic về tác hại thiếu ngủ với AI
+              </p>
+            </div>
+          </a>
+          <a
+            href="bai-6.html"
+            class="card-hover bg-slate-50 rounded-xl border border-sky-100 block overflow-hidden"
+          >
+            <div class="project-media project-media-card" data-project-img>
+              <img src="images/bai-6-cover.png" alt="Exercise 6" />
+              <div data-img-fallback class="project-media-fallback">
+                <svg
+                  class="w-8 h-8 opacity-50"
+                  fill="none"
+                  stroke="currentColor"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="1.5"
+                    d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z"
+                  />
+                </svg>
+              </div>
+            </div>
+            <div class="p-5">
+              <span
+                class="text-xs font-medium text-sky-600 bg-sky-50 px-2 py-1 rounded"
+                >Exercise 6</span
+              >
+              <h3 class="font-semibold text-slate-800 mt-3">
+                AI có trách nhiệm
+              </h3>
+              <p class="text-sm text-slate-500 mt-2">
+                Nguyên tắc sử dụng AI trong học thuật
+              </p>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== FOOTER ========== -->
+    <footer class="bg-slate-800 text-slate-400 py-10">
+      <div class="max-w-5xl mx-auto px-4 sm:px-6 text-center text-sm">
+        <p class="text-slate-300 font-medium mb-1">
+          Nông Thị Tâm — Portfolio
+        </p>
+      </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+  </body>
+</html>
